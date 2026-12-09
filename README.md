@@ -1,4 +1,4 @@
-# Ground
+# Ground News
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Ground News is a news aggregation platform, built by Snapwise Inc. and backed by
 
 **Areas:** Company · News · Media · Media Bias · News Aggregation · Journalism · Media Monitoring · Consumer App
 
-## Ground on APIs.io
+## Ground News on APIs.io
 
-Everything profiled for Ground is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ground/](https://apis.io/providers/ground/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Ground News is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ground/](https://apis.io/providers/ground/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,25 +80,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ground Domain Security](https://apis.io/security/ground/ground-domain-security/)
+- [Ground News Domain Security](https://apis.io/security/ground/ground-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ground Plans Pricing](https://apis.io/plans/ground/ground-plans-pricing/)
+- [Ground News Plans Pricing](https://apis.io/plans/ground/ground-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ground Rate Limits](https://apis.io/rate-limits/ground/ground-rate-limits/)
+- [Ground News Rate Limits](https://apis.io/rate-limits/ground/ground-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://ground.news/)
+- [Documentation](https://help.ground.news/)
 - [Pricing](https://ground.news/subscribe)
 - [Sign up](https://ground.news/login)
 - [Support](https://ground.news/contact-us)
@@ -108,7 +109,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 19.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -117,7 +118,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 65.8 |
+| Access clarity | 68.1 |
 
 **Agent readiness 2.5** — human-only
 
@@ -142,8 +143,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ground/](https://apis.io/providers/ground/).
 
@@ -151,7 +159,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ground: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ground News: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
